@@ -23,7 +23,5 @@ SOFTWARE.
 
 
 
-This is edited shit 
-
-
-next edtied shit
+no edited shit 
+changed on both branches
